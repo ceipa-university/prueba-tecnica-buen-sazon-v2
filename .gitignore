@@ -1,0 +1,34 @@
+# .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+.vs/
+
+# Packages
+packages/
+*.nupkg
+
+# Publish outputs
+publish/
+PublishProfiles/
+*.pubxml.user
+
+# IDE
+.idea/
+*.DotSettings.user
+
+# LocalDB artifacts
+*.mdf
+*.ldf
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Secrets — por si alguien agrega un appsettings con credenciales
+appsettings.Development.json
+appsettings.Local.json
+*.env
+.env
